@@ -1,0 +1,2 @@
+C:/Users/ALTamimi/Desktop/Uni/3rd Year/Second Semester/Deep Learning/NewProject/Dataset2/dataset/smoking/train
+C:/Users/ALTamimi/Desktop/Uni/3rd Year/Second Semester/Deep Learning/NewProject/Dataset2/dataset/smoking/validation

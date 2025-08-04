@@ -1,0 +1,4 @@
+train: C:/Users/ALTamimi/Desktop/Uni/3rd Year/Second Semester/Deep Learning/NewProject/Dataset2/dataset/smoking/train
+val: C:/Users/ALTamimi/Desktop/Uni/3rd Year/Second Semester/Deep Learning/NewProject/Dataset2/dataset/smoking/validation
+nc: 1
+names: ['cigarette']
